@@ -1,0 +1,6 @@
+{
+  "name": "LUMIERE | Digital Lookbook",
+  "description": "Architectural monochrome fashion lookbook, curated collection catalog, editorial product details, and personal wishlist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
